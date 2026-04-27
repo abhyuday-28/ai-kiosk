@@ -1,0 +1,221 @@
+﻿Symptoms,Disease,Cure,Medicine,SlotAngle
+"runny nose, sore throat, cough, mild fever",Common Cold / Upper Respiratory Infection,"Rest, fluids, steam inhalation",Paracetamol / Cough syrup,60
+"high fever, body aches, chills, sore throat",Influenza (Flu),"Rest, hydration, antiviral if prescribed",Paracetamol / Ibuprofen,120
+"watery diarrhea, vomiting, abdominal cramps",Acute Gastroenteritis (Diarrhea),"Oral rehydration, light diet",ORS Solution,180
+"high fever, severe body pain, skin rash",Dengue,"Hydration, medical monitoring",Paracetamol (avoid NSAIDs),240
+"high fever, chills, sweating, headache",Malaria,Medical evaluation and antimalarial treatment,Antimalarial (as prescribed),300
+"persistent high fever, weakness, stomach pain",Typhoid,Antibiotics as prescribed,Azithromycin (as prescribed),360
+"persistent cough, weight loss, night sweats",Tuberculosis,Immediate medical evaluation and long-term therapy,Isoniazid (under supervision),medicine not available
+"fever, cough, loss of smell/taste, breathlessness",COVID-19,"Isolation, medical care as needed",Paracetamol for fever; seek care,medicine not available
+"frequent urination, thirst, fatigue",Type 2 Diabetes,"Diet, exercise, medical management",Metformin,medicine not available
+"often asymptomatic, headache, dizziness",Hypertension,"Lifestyle modification, medications",Amlodipine,medicine not available
+"fever, body ache, malaise",Viral Fever (unspecified),Increase fluid intake and rest,Azithromycin,medicine not available
+"itchy skin, red patches, dryness",Eczema,Avoid allergen exposure,Antifungal cream,medicine not available
+"burning urination, frequent urination, lower abdominal pain",Urinary Tract Infection,Consult a doctor immediately,Pantoprazole,medicine not available
+"itchy skin, red patches, dryness",Eczema,Gargle with salt water,Antacid (Tums/antacid syrup),medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Follow prescribed chronic disease regimen,Amoxicillin,medicine not available
+"fever, breathlessness, diarrhea",UTI - recurrent,Take prescribed antibiotics,Losartan,medicine not available
+"high fever, severe joint pain, rash",Chikungunya,Use warm compress,Metronidazole,medicine not available
+"severe flank pain, blood in urine, nausea",Kidney Stone,Use inhaler as directed,Metformin,medicine not available
+"chronic cough, breathlessness, sputum production",COPD,Gargle with salt water,Salbutamol Inhaler,medicine not available
+"wheezing, cough, difficulty feeding (young children)",Bronchiolitis,Consult a doctor immediately,Antifungal cream,medicine not available
+"fever, itchy blisters, malaise",Chickenpox,Gargle with salt water,Aspirin,medicine not available
+"wheezing, breathlessness, cough",Asthma,Consult a doctor immediately,Azithromycin,medicine not available
+"severe flank pain, blood in urine, nausea",Kidney Stone,Avoid allergen exposure,Metformin,medicine not available
+"jaundice, dark urine, abdominal pain",Hepatitis A,Avoid allergen exposure,Amoxicillin,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Take prescribed antibiotics,Antifungal cream,medicine not available
+"fatigue, nausea, constipation",Ear wax impaction,Apply topical cream,Amoxicillin,medicine not available
+"fever, body ache, malaise",Viral Fever (unspecified),Physiotherapy and rest,Ibuprofen,medicine not available
+"itchy skin, red patches, dryness",Eczema,Apply topical cream,Amoxicillin,medicine not available
+"facial pain, nasal congestion, headache",Sinusitis,Refer to specialist,Metronidazole,medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Clean and keep area dry,Levocetirizine,medicine not available
+"itchy ring-shaped rash, scaling",Fungal Infection (Tinea),Seek urgent medical care,Antifungal cream,medicine not available
+"itchy ring-shaped rash, scaling",Fungal Infection (Tinea),Apply topical cream,Metformin,medicine not available
+"itchy skin, red patches, dryness",Eczema,Consult a doctor immediately,Ibuprofen,medicine not available
+"upper abdominal pain, nausea, bloating",Gastritis,Use warm compress,Losartan,medicine not available
+"chronic cough, breathlessness, sputum production",COPD,Follow prescribed chronic disease regimen,Salbutamol Inhaler,medicine not available
+"skin rash, constipation, chest pain",Gastroenteritis (viral),Rest and hydration,Cetirizine,medicine not available
+"skin rash, breathlessness, itching",Pilonidal Cyst,Use inhaler as directed,Cetirizine,medicine not available
+"fever, itchy blisters, malaise",Chickenpox,Rest and hydration,Amoxicillin,medicine not available
+"vomiting, diarrhea, abdominal cramps",Food Poisoning,Physiotherapy and rest,Antacid (Tums/antacid syrup),medicine not available
+"fever, rash, cough, conjunctivitis",Measles,Use warm compress,Omeprazole,medicine not available
+"wheezing, cough, difficulty feeding (young children)",Bronchiolitis,Clean and keep area dry,Paracetamol,medicine not available
+"upper abdominal pain, nausea, bloating",Gastritis,Use warm compress,Doxycycline,medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Consult a doctor immediately,Aspirin,medicine not available
+"constipation, chest pain, cough",Ear wax impaction,Use warm compress,Antifungal cream,medicine not available
+"restlessness, palpitations, excessive worry",Anxiety Disorder,Clean and keep area dry,Antifungal cream,medicine not available
+"jaundice, dark urine, abdominal pain",Hepatitis A,Follow prescribed chronic disease regimen,Losartan,medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Apply topical cream,Antacid (Tums/antacid syrup),medicine not available
+"sore throat, difficulty swallowing, fever",Tonsillitis,Clean and keep area dry,Cetirizine,medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Rest and hydration,ORS Solution,medicine not available
+"fatigue, swelling, decreased urine output",Chronic Kidney Disease,Rest and hydration,Aspirin,medicine not available
+"lower abdominal pain, fever, nausea",Appendicitis,Refer to specialist,Ibuprofen,medicine not available
+"high fever, severe joint pain, rash",Chikungunya,Increase fluid intake and rest,Prednisone (as prescribed),medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Follow prescribed chronic disease regimen,Prednisone (as prescribed),medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Maintain a bland diet,Cetirizine,medicine not available
+"severe flank pain, blood in urine, nausea",Kidney Stone,Apply topical cream,Salbutamol Inhaler,medicine not available
+"cough, itching, diarrhea",Ear wax impaction,Avoid allergen exposure,Cetirizine,medicine not available
+"sneezing, runny nose, itchy eyes",Allergic Rhinitis,Use warm compress,Cetirizine,medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Clean and keep area dry,Levocetirizine,medicine not available
+"weight loss, palpitations, heat intolerance",Hyperthyroidism,Maintain a bland diet,Aspirin,medicine not available
+"joint pain, swelling, morning stiffness",Rheumatoid Arthritis,Seek urgent medical care,Paracetamol,medicine not available
+"burning urination, frequent urination, lower abdominal pain",Urinary Tract Infection,Clean and keep area dry,Prednisone (as prescribed),medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Take prescribed antibiotics,Amlodipine,medicine not available
+"fever, cough, chest pain, breathlessness",Pneumonia,Use warm compress,Salbutamol Inhaler,medicine not available
+"fever, itchy blisters, malaise",Chickenpox,Use warm compress,Antifungal cream,medicine not available
+"thirst, dry mouth, reduced urine output",Dehydration,Increase fluid intake and rest,Pantoprazole,medicine not available
+"sneezing, runny nose, itchy eyes",Allergic Rhinitis,Rest and hydration,Ibuprofen,medicine not available
+"chest tightness on exertion, relieved by rest",Angina,Seek urgent medical care,Omeprazole,medicine not available
+"sneezing, runny nose, itchy eyes",Allergic Rhinitis,Consult a doctor immediately,Ondansetron,medicine not available
+"facial pain, nasal congestion, headache",Sinusitis,Refer to specialist,ORS Solution,medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Apply topical cream,ORS Solution,medicine not available
+"chest pain, exertional breathlessness, sweating",Heart Disease (Ischemic),Maintain a bland diet,Metronidazole,medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Avoid allergen exposure,Antacid (Tums/antacid syrup),medicine not available
+"fever, rash, cough, conjunctivitis",Measles,Refer to specialist,Aspirin,medicine not available
+"fever, cough, chest pain, breathlessness",Pneumonia,Consult a doctor immediately,Aspirin,medicine not available
+"wheezing, cough, difficulty feeding (young children)",Bronchiolitis,Take prescribed antibiotics,Metformin,medicine not available
+"facial pain, nasal congestion, headache",Sinusitis,Take prescribed antibiotics,Salbutamol Inhaler,medicine not available
+"wheezing, cough, difficulty feeding (young children)",Bronchiolitis,Avoid allergen exposure,Clotrimazole (topical),medicine not available
+"fever, cough, chest pain, breathlessness",Pneumonia,Consult a doctor immediately,Levocetirizine,medicine not available
+"itchy ring-shaped rash, scaling",Fungal Infection (Tinea),Gargle with salt water,Antifungal cream,medicine not available
+"abdominal pain, bloating, constipation/diarrhea",Irritable Bowel Syndrome,Maintain a bland diet,Metronidazole,medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Increase fluid intake and rest,Ibuprofen,medicine not available
+"burning urination, frequent urination, lower abdominal pain",Urinary Tract Infection,Rest and hydration,Paracetamol,medicine not available
+"high fever, severe joint pain, rash",Chikungunya,Take prescribed antibiotics,Salbutamol Inhaler,medicine not available
+"fatigue, swelling, decreased urine output",Chronic Kidney Disease,Consult a doctor immediately,Aspirin,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Physiotherapy and rest,Metformin,medicine not available
+"chest tightness on exertion, relieved by rest",Angina,Rest and hydration,Doxycycline,medicine not available
+"sore throat, difficulty swallowing, fever",Tonsillitis,Maintain a bland diet,Azithromycin,medicine not available
+"thirst, dry mouth, reduced urine output",Dehydration,Seek urgent medical care,Losartan,medicine not available
+"abdominal pain, diarrhea, vomiting",Dengue Hemorrhagic (severe),Physiotherapy and rest,Omeprazole,medicine not available
+"headache, diarrhea, dizziness",UTI - recurrent,Rest and hydration,Omeprazole,medicine not available
+"spinning sensation, dizziness on head movement",Vertigo (BPPV),Use warm compress,Azithromycin,medicine not available
+"intense itching, rashes especially at night",Scabies,Consult a doctor immediately,Amlodipine,medicine not available
+"wheezing, breathlessness, cough",Asthma,Physiotherapy and rest,Salbutamol Inhaler,medicine not available
+"severe one-sided headache, nausea, sensitivity to light",Migraine,Physiotherapy and rest,Azithromycin,medicine not available
+"itchy skin, red patches, dryness",Eczema,Apply topical cream,Metronidazole,medicine not available
+"intense itching, rashes especially at night",Scabies,Use inhaler as directed,Antacid (Tums/antacid syrup),medicine not available
+"vomiting, diarrhea, abdominal cramps",Food Poisoning,Seek urgent medical care,Metronidazole,medicine not available
+"persistent cough, mucus, fatigue",Bronchitis,Take prescribed antibiotics,ORS Solution,medicine not available
+"itchy ring-shaped rash, scaling",Fungal Infection (Tinea),Apply topical cream,Metformin,medicine not available
+"itching, dizziness, joint pain",Ear wax impaction,Seek urgent medical care,Cetirizine,medicine not available
+"ear pain, fever, difficulty hearing",Otitis Media (Ear infection),Gargle with salt water,Losartan,medicine not available
+"fever, cough, chest pain, breathlessness",Pneumonia,Consult a doctor immediately,Metronidazole,medicine not available
+"itching, constipation, chest pain",Dengue Hemorrhagic (severe),Consult a doctor immediately,Doxycycline,medicine not available
+"vomiting, diarrhea, abdominal cramps",Food Poisoning,Use inhaler as directed,Amlodipine,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Maintain a bland diet,Losartan,medicine not available
+"thirst, dry mouth, reduced urine output",Dehydration,Refer to specialist,Omeprazole,medicine not available
+"joint pain, dizziness, skin rash",Dengue Hemorrhagic (severe),Physiotherapy and rest,Paracetamol,medicine not available
+"fever, rash, cough, conjunctivitis",Measles,Use warm compress,ORS Solution,medicine not available
+"chronic cough, breathlessness, sputum production",COPD,Clean and keep area dry,Pantoprazole,medicine not available
+"vomiting, diarrhea, abdominal cramps",Food Poisoning,Gargle with salt water,Omeprazole,medicine not available
+"thirst, dry mouth, reduced urine output",Dehydration,Avoid allergen exposure,Antacid (Tums/antacid syrup),medicine not available
+"itching, cough, chest pain",Dengue Hemorrhagic (severe),Use warm compress,Azithromycin,medicine not available
+"joint pain, vomiting, breathlessness",Pilonidal Cyst,Maintain a bland diet,Levocetirizine,medicine not available
+"persistent cough, mucus, fatigue",Bronchitis,Follow prescribed chronic disease regimen,Aspirin,medicine not available
+"joint pain, stiffness, reduced mobility",Osteoarthritis,Follow prescribed chronic disease regimen,Pantoprazole,medicine not available
+"lower abdominal pain, fever, nausea",Appendicitis,Maintain a bland diet,Levocetirizine,medicine not available
+"high body temperature, confusion, dizziness",Heat Stroke,Physiotherapy and rest,Cetirizine,medicine not available
+"restlessness, palpitations, excessive worry",Anxiety Disorder,Use warm compress,Clotrimazole (topical),medicine not available
+"joint pain, stiffness, reduced mobility",Osteoarthritis,Refer to specialist,Cetirizine,medicine not available
+"joint pain, stiffness, reduced mobility",Osteoarthritis,Avoid allergen exposure,Clotrimazole (topical),medicine not available
+"fatigue, swelling, decreased urine output",Chronic Kidney Disease,Follow prescribed chronic disease regimen,Clotrimazole (topical),medicine not available
+"weight loss, palpitations, heat intolerance",Hyperthyroidism,Gargle with salt water,Prednisone (as prescribed),medicine not available
+"joint pain, swelling, morning stiffness",Rheumatoid Arthritis,Physiotherapy and rest,Antacid (Tums/antacid syrup),medicine not available
+"intense itching, rashes especially at night",Scabies,Increase fluid intake and rest,Salbutamol Inhaler,medicine not available
+"facial pain, nasal congestion, headache",Sinusitis,Use inhaler as directed,Metronidazole,medicine not available
+"wheezing, cough, difficulty feeding (young children)",Bronchiolitis,Maintain a bland diet,Amlodipine,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Consult a doctor immediately,Losartan,medicine not available
+"fatigue, weight gain, cold intolerance",Hypothyroidism,Apply topical cream,Ibuprofen,medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Follow prescribed chronic disease regimen,Paracetamol,medicine not available
+"persistent low mood, loss of interest, fatigue",Depression,Use inhaler as directed,Doxycycline,medicine not available
+"persistent low mood, loss of interest, fatigue",Depression,Apply topical cream,Antifungal cream,medicine not available
+"spinning sensation, dizziness on head movement",Vertigo (BPPV),Increase fluid intake and rest,Losartan,medicine not available
+"red eye, discharge, itching",Conjunctivitis,Avoid allergen exposure,Amlodipine,medicine not available
+"headache, chest pain, fatigue",Ear wax impaction,Refer to specialist,Levocetirizine,medicine not available
+"fever, diarrhea, dizziness",Dengue Hemorrhagic (severe),Follow prescribed chronic disease regimen,ORS Solution,medicine not available
+"thirst, dry mouth, reduced urine output",Dehydration,Apply topical cream,Levocetirizine,medicine not available
+"joint pain, stiffness, reduced mobility",Osteoarthritis,Apply topical cream,Metronidazole,medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Use warm compress,Amlodipine,medicine not available
+"intense itching, rashes especially at night",Scabies,Consult a doctor immediately,Prednisone (as prescribed),medicine not available
+"persistent cough, mucus, fatigue",Bronchitis,Avoid allergen exposure,Aspirin,medicine not available
+"restlessness, palpitations, excessive worry",Anxiety Disorder,Maintain a bland diet,Pantoprazole,medicine not available
+"persistent cough, mucus, fatigue",Bronchitis,Clean and keep area dry,Cetirizine,medicine not available
+"chest pain, exertional breathlessness, sweating",Heart Disease (Ischemic),Increase fluid intake and rest,Metformin,medicine not available
+"jaundice, dark urine, abdominal pain",Hepatitis A,Take prescribed antibiotics,Doxycycline,medicine not available
+"severe flank pain, blood in urine, nausea",Kidney Stone,Follow prescribed chronic disease regimen,Amlodipine,medicine not available
+"fatigue, pallor, shortness of breath",Anemia,Gargle with salt water,Antacid (Tums/antacid syrup),medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Increase fluid intake and rest,Ondansetron,medicine not available
+"vomiting, breathlessness, joint pain",UTI - recurrent,Use warm compress,Ibuprofen,medicine not available
+"severe one-sided headache, nausea, sensitivity to light",Migraine,Consult a doctor immediately,Clotrimazole (topical),medicine not available
+"high body temperature, confusion, dizziness",Heat Stroke,Apply topical cream,Prednisone (as prescribed),medicine not available
+"severe flank pain, blood in urine, nausea",Kidney Stone,Refer to specialist,Salbutamol Inhaler,medicine not available
+"lower abdominal pain, fever, nausea",Appendicitis,Gargle with salt water,Clotrimazole (topical),medicine not available
+"high body temperature, confusion, dizziness",Heat Stroke,Refer to specialist,Antifungal cream,medicine not available
+"restlessness, palpitations, excessive worry",Anxiety Disorder,Physiotherapy and rest,ORS Solution,medicine not available
+"intense itching, rashes especially at night",Scabies,Physiotherapy and rest,Aspirin,medicine not available
+"intense itching, rashes especially at night",Scabies,Clean and keep area dry,ORS Solution,medicine not available
+"breathlessness, headache, fever",Dengue Hemorrhagic (severe),Clean and keep area dry,Metronidazole,medicine not available
+"fatigue, jaundice, abdominal discomfort",Hepatitis B,Use warm compress,Amoxicillin,medicine not available
+"high fever, severe joint pain, rash",Chikungunya,Gargle with salt water,Amoxicillin,medicine not available
+"fatigue, swelling, decreased urine output",Chronic Kidney Disease,Consult a doctor immediately,Azithromycin,medicine not available
+"chest pain, fatigue, skin rash",Ear wax impaction,Use warm compress,Azithromycin,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Clean and keep area dry,Salbutamol Inhaler,medicine not available
+"fever, cough, abdominal pain",Urinary Incontinence,Maintain a bland diet,Amlodipine,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Follow prescribed chronic disease regimen,Metformin,medicine not available
+"sudden severe joint pain, redness, swelling",Gout,Seek urgent medical care,Metronidazole,medicine not available
+"severe one-sided headache, nausea, sensitivity to light",Migraine,Increase fluid intake and rest,Azithromycin,medicine not available
+"upper abdominal pain, nausea, bloating",Gastritis,Gargle with salt water,Antifungal cream,medicine not available
+"persistent low mood, loss of interest, fatigue",Depression,Gargle with salt water,Prednisone (as prescribed),medicine not available
+"intense itching, rashes especially at night",Scabies,Maintain a bland diet,Doxycycline,medicine not available
+"itchy skin, red patches, dryness",Eczema,Rest and hydration,Antifungal cream,medicine not available
+"burning stomach pain, nausea, indigestion",Peptic Ulcer,Seek urgent medical care,Doxycycline,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Use warm compress,Prednisone (as prescribed),medicine not available
+"severe flank pain, blood in urine, nausea",Kidney Stone,Clean and keep area dry,Prednisone (as prescribed),medicine not available
+"joint pain, swelling, morning stiffness",Rheumatoid Arthritis,Increase fluid intake and rest,Prednisone (as prescribed),medicine not available
+"upper abdominal pain, nausea, bloating",Gastritis,Consult a doctor immediately,ORS Solution,medicine not available
+"fever, body ache, malaise",Viral Fever (unspecified),Use warm compress,ORS Solution,medicine not available
+"fever, rash, cough, conjunctivitis",Measles,Seek urgent medical care,Losartan,medicine not available
+"chronic cough, breathlessness, sputum production",COPD,Apply topical cream,Salbutamol Inhaler,medicine not available
+"joint pain, swelling, morning stiffness",Rheumatoid Arthritis,Apply topical cream,Doxycycline,medicine not available
+"chest pain, exertional breathlessness, sweating",Heart Disease (Ischemic),Consult a doctor immediately,Pantoprazole,medicine not available
+"fever, body ache, malaise",Viral Fever (unspecified),Consult a doctor immediately,Omeprazole,medicine not available
+"red scaly patches, itching, flaking",Psoriasis,Take prescribed antibiotics,Paracetamol,medicine not available
+"fatigue, weight gain, cold intolerance",Hypothyroidism,Clean and keep area dry,Doxycycline,medicine not available
+"wheezing, breathlessness, cough",Asthma,Increase fluid intake and rest,Salbutamol Inhaler,medicine not available
+"facial pain, nasal congestion, headache",Sinusitis,Use warm compress,Antacid (Tums/antacid syrup),medicine not available
+"chest tightness on exertion, relieved by rest",Angina,Seek urgent medical care,Azithromycin,medicine not available
+"high body temperature, confusion, dizziness",Heat Stroke,Physiotherapy and rest,Levocetirizine,medicine not available
+"facial pain, nasal congestion, headache",Sinusitis,Increase fluid intake and rest,Ondansetron,medicine not available
+"spinning sensation, dizziness on head movement",Vertigo (BPPV),Clean and keep area dry,Doxycycline,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Seek urgent medical care,Prednisone (as prescribed),medicine not available
+"joint pain, swelling, morning stiffness",Rheumatoid Arthritis,Refer to specialist,Losartan,medicine not available
+"spinning sensation, dizziness on head movement",Vertigo (BPPV),Rest and hydration,Aspirin,medicine not available
+"itchy skin, red patches, dryness",Eczema,Physiotherapy and rest,Amoxicillin,medicine not available
+"chest pain, exertional breathlessness, sweating",Heart Disease (Ischemic),Take prescribed antibiotics,Prednisone (as prescribed),medicine not available
+"diarrhea, constipation, abdominal pain",Gastroenteritis (viral),Take prescribed antibiotics,ORS Solution,medicine not available
+"weight loss, palpitations, heat intolerance",Hyperthyroidism,Use inhaler as directed,Losartan,medicine not available
+"high fever, severe joint pain, rash",Chikungunya,Physiotherapy and rest,Omeprazole,medicine not available
+"high fever, severe joint pain, rash",Chikungunya,Increase fluid intake and rest,Amlodipine,medicine not available
+"persistent low mood, loss of interest, fatigue",Depression,Use inhaler as directed,Amoxicillin,medicine not available
+"swollen salivary glands, fever, jaw pain",Mumps,Physiotherapy and rest,Clotrimazole (topical),medicine not available
+"fever, cough, chest pain, breathlessness",Pneumonia,Maintain a bland diet,Clotrimazole (topical),medicine not available
+"sore throat, difficulty swallowing, fever",Tonsillitis,Use warm compress,Ibuprofen,medicine not available
+"redness, warmth, swelling, pain",Skin Infection,Refer to specialist,Doxycycline,medicine not available
+"joint pain, swelling, morning stiffness",Rheumatoid Arthritis,Avoid allergen exposure,Ondansetron,medicine not available
+"fatigue, sore throat, nausea",UTI - recurrent,Increase fluid intake and rest,Antifungal cream,medicine not available
+"fever, cough, chest pain, breathlessness",Pneumonia,Physiotherapy and rest,Cetirizine,medicine not available
+"joint pain, stiffness, reduced mobility",Osteoarthritis,Take prescribed antibiotics,Prednisone (as prescribed),medicine not available
+"lower abdominal pain, fever, nausea",Appendicitis,Increase fluid intake and rest,Losartan,medicine not available
+"sudden severe joint pain, redness, swelling",Gout,Seek urgent medical care,Levocetirizine,medicine not available
+"ear pain, fever, difficulty hearing",Otitis Media (Ear infection),Seek urgent medical care,Levocetirizine,medicine not available
+"facial pain, nasal congestion, headache",Sinusitis,Physiotherapy and rest,Losartan,medicine not available
+"high fever, severe joint pain, rash",Chikungunya,Increase fluid intake and rest,Doxycycline,medicine not available
+"chest tightness on exertion, relieved by rest",Angina,Clean and keep area dry,Antifungal cream,medicine not available
+"sudden severe joint pain, redness, swelling",Gout,Use warm compress,Antifungal cream,medicine not available
+"ear pain, fever, difficulty hearing",Otitis Media (Ear infection),Physiotherapy and rest,Pantoprazole,medicine not available
+"red swollen painful skin area, warmth",Cellulitis,Maintain a bland diet,Losartan,medicine not available
+"wheezing, breathlessness, cough",Asthma,Gargle with salt water,Amlodipine,medicine not available
+"ear pain, fever, difficulty hearing",Otitis Media (Ear infection),Take prescribed antibiotics,Clotrimazole (topical),medicine not available
+"chest tightness on exertion, relieved by rest",Angina,Physiotherapy and rest,Salbutamol Inhaler,medicine not available
+"severe flank pain, blood in urine, nausea",Kidney Stone,Take prescribed antibiotics,Losartan,medicine not available
